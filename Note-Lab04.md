@@ -55,3 +55,6 @@ tvDot.setText("CenterX : " + dotParcelable.getCenterX() +
 เทียบระหว่าง SERIALIZABLE และ PARCELABLE
 
 PARCELABLE เหมาะกับ android กว่า SERIALIZABLE และ PARCELABLE ไม่เปลือง memory และทั้งคู่เป็นการส่งทางเดียวส่งแล้วจบ แต่ถ้าอยากจะส่งกลับจะต้องเขียนเอง
+
+Homework Lab04
+- กดปุ่มแชร์ เพื่อแชร์รูปลง facebook
