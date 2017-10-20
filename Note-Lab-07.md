@@ -24,7 +24,8 @@ activity_main.xml (result)
 
 3. Add dependency
 
-```depedencies{
+```
+depedencies{
 
    //retrofit2
    compile 'com.squareup.retrofit2:retrofit:2.2.0'
@@ -32,14 +33,16 @@ activity_main.xml (result)
    //gson converter by retrofit
    compile 'com.squareup.retrofit2:converter-gson:2.2.0'
 
- }```
+ }
+```
 
 ตัวแรกเป็น retrofit จะทำให้เราสามารถใช้คำสั่งต่างๆของ retrofit ได้ 
 ตัวที่สอง เป็น Gson converter ไว้สำหรับแปลง Json จาก Server ให้อยู่ในรูป Java(POJO)
 
 4.findViewById และ setOnClick ให้กับ button
 
-``` private LinearLayout layoutForm;
+```
+private LinearLayout layoutForm;
 private LinearLayout layoutProgress;
 private LinearLayout layoutResult;
 private EditText edUsername;
@@ -64,6 +67,6 @@ private TextView tvResult;
    tvResult = (TextView) findViewById(R.id.tvResult);
    //setOnClick
    btOk.setOnClickListener(onBtSendClickListener);
- } ```
-
+ }
+```
 
