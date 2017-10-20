@@ -2,11 +2,12 @@
 
 หลักการทำงาน credit by. akexorcist.com
 สามารถใช้ร่วมกันกับ Okhttp ได้(เจ้าของเดียวกัน)
-ขอ Permission
+1.ขอ Permission
 
 > <uses-permission android:name="android.permission.INTERNET" />
 
 อันนี้ถือว่าสำคัญมาก
+
 2.สร้าง Layout เพื่อกรอก Github username
 
 activity_main.xml (form)
