@@ -102,3 +102,6 @@ $gradle test
 แสดงผลดังนี้
 
 ![](http://www.somkiat.cc/wp-content/uploads/2015/03/result-1024x486.png)
+
+http://www.somkiat.cc/unit-testing-for-android/ 
+ขอบคุณอาจารย์มากครับ
