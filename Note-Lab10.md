@@ -54,7 +54,8 @@ Mockito 1.9.5
 Robolectric 2.2
 ให้ทำการ config ในไฟล์ unittest/build.gradle ดังนี้
 
-``` evaluationDependsOn(":app")
+``` 
+evaluationDependsOn(":app")
 
 apply plugin: 'java'
 
@@ -78,7 +79,8 @@ tasks.withType(Test) {
     include "**/*Should.class"
     include "**/*Test.class"
     include "**/*Tests.class"
-} ```
+} 
+```
 
 view rawbuild.gradle hosted with ❤ by GitHub
 4. สร้าง Test case ใน unittest แบบง่ายๆ
